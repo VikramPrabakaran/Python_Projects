@@ -27,4 +27,4 @@ while True:
                     users[name]["password"] = input("New password: ")
                     print("Password reset successful!")
                 else:
-                    print("Invalid Information")f
+                    print("Invalid Information")
