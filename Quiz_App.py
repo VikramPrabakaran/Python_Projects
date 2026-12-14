@@ -1,8 +1,6 @@
-
 import pandas as pd
 
 SCORE_FILE = "scores.csv"
-
 
 class Question:
     def __init__(self, text, options, answer):
@@ -16,7 +14,6 @@ class Question:
             print("   " + str(key) + ". " + value)
 
 
-
 class Player:
     def __init__(self, name):
         self.name = name
@@ -26,7 +23,6 @@ class Player:
     def add_attempt(self, score):
         self.attempts += 1
         self.unique_scores.add(score)
-
 
 
 class ScoreBoard:
